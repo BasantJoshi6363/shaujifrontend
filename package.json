@@ -1,0 +1,25 @@
+{
+  "name": "shauji-public",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "devDependencies": {
+    "@fontsource/poppins": "^5.2.7",
+    "@sveltejs/adapter-static": "^4.0.1",
+    "@sveltejs/kit": "^3.5.2",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "remixicon": "^4.6.0",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.2"
+  },
+  "scripts": {
+    "dev": "vite dev --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test": "node --import tsx --test \"src/lib/**/*.test.ts\""
+  }
+}
